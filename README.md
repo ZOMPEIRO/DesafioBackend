@@ -46,4 +46,7 @@ SELECT no SQLSERVER
 <img width="1920" height="1080" alt="Captura de tela 2025-10-02 203323" src="https://github.com/user-attachments/assets/a6e858ea-6bc0-4aae-a3a3-eef02a815572" />
 
 
+7 - Para executar os testes, abrir o terminal e digitar a instrucao dotnet test .
+
+
 
